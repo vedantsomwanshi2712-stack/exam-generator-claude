@@ -1,4 +1,3 @@
-[README.md](https://github.com/user-attachments/files/32142298/README.md)
 # The Drill
 
 An exam-drill tool built on the Anthropic (Claude) API. You paste in your own lecture notes, and it writes exam-style questions from them, puts you through the paper under a live countdown, and marks your answers.
